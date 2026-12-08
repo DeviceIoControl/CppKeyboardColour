@@ -73,12 +73,12 @@ void Console::SetTitle(const std::wstring& title, bool bLogTitle /* = true */)
 
 void Console::Hide()
 {
-	m_isVisible = !ShowWindow(m_hWnd, this->IsVisible() ? SW_HIDE : SW_NORMAL);
+	m_isVisible = !ShowWindow(m_hWnd, m_isVisible ? SW_HIDE : SW_NORMAL);
 }
 
 void Console::Show()
 {
-	m_isVisible = ShowWindow(m_hWnd, !this->IsVisible() ? SW_SHOW : SW_NORMAL);
+	m_isVisible = ShowWindow(m_hWnd, !m_isVisible ? SW_SHOW : SW_NORMAL);
 }
 
 void Console::Prompt(const std::wstring& msg)

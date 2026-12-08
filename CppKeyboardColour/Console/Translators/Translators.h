@@ -17,3 +17,4 @@
 #include "ChineseSimplifiedTranslator.h"
 #include "ChineseTraditionalTranslator.h"
 #include "PolishTranslator.h"
+#include "TurkishTranslator.h"

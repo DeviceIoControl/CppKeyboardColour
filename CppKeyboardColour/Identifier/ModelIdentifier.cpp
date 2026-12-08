@@ -17,7 +17,7 @@ namespace
 		MODEL_ID_NP50PXX, MODEL_ID_V175RXX, MODEL_ID_V265RXX,
 		MODEL_ID_NP70RXX, MODEL_ID_W230SXX, MODEL_ID_V370EXX,
 		MODEL_ID_V150RXX, MODEL_ID_NP55HXX, MODEL_ID_NP50RNX,
-		//, MODEL_ID_NH77XX
+		MODEL_ID_NP70RXX, //, MODEL_ID_NH77XX
 	};
 
 	std::array constexpr g_TripleZoneWmiModelIds
@@ -152,6 +152,7 @@ std::wstring_view ModelIdentifier::ConvertModelIdToString(uint32_t modelId)
 	case MODEL_ID_NP50PXX:
 		return L"CLEVO NP50PXX Series";
 
+	case MODEL_ID_NP70RNX:
 	case MODEL_ID_NP70RXX:
 		return L"CLEVO NP70RXX Series";
 

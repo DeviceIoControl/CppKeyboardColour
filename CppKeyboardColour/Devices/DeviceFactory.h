@@ -3,7 +3,6 @@
 #pragma once
 
 #include "IDevice.h"
-#include "../Common/KeyboardType.h"
 #include "../Channels/IDeviceChannel.h"
 #include "../Identifier/ModelIdentifier.h"
 

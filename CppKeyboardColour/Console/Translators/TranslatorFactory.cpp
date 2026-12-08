@@ -77,6 +77,9 @@ namespace
 
 		case MAKELANGID(LANG_POLISH, SUBLANG_POLISH_POLAND):
 			return std::make_unique<PolishTranslator>();
+
+		case MAKELANGID(LANG_TURKISH, SUBLANG_TURKISH_TURKEY):
+			return std::make_unique<TurkishTranslator>();
 		}
 
 		return nullptr;
